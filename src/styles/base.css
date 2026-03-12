@@ -1,0 +1,26 @@
+:root {
+  --bg-header: #18181b;
+  --bg-viewer: #3c3c3c;
+  --bg-sidebar: #1f1f23;
+  --accent: #f59e0b;
+  --accent-dashed: rgba(245,158,11,0.55);
+  --note-margin: 240px;
+  --note-card-width: 218px;
+  --text-primary: #111827;
+  --text-secondary: #6b7280;
+  --text-muted: #9ca3af;
+  --font: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --transition: 0.15s ease;
+  --sidebar-left-w: 200px;
+  --sidebar-right-w: 260px;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; font-family: var(--font); color: var(--text-primary); overflow: hidden; }
+
+#progress-bar {
+  position: fixed; top: 0; left: 0;
+  height: 2px; width: 0%;
+  background: var(--accent); z-index: 300;
+  transition: width 0.1s linear; pointer-events: none;
+}

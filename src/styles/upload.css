@@ -1,0 +1,51 @@
+#upload-screen {
+  position: fixed; inset: 0; z-index: 100;
+  display: flex; align-items: center; justify-content: center;
+  background: radial-gradient(120% 120% at 40% 20%, #1c2b45 0%, #0f1117 55%, #1a0e00 100%);
+}
+
+.upload-card {
+  text-align: center;
+  padding: 60px 52px;
+  background: rgba(255,255,255,0.04);
+  backdrop-filter: blur(24px);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 24px;
+  box-shadow: 0 32px 80px rgba(0,0,0,0.5), inset 0 1px 0 rgba(255,255,255,0.08);
+  max-width: 480px; width: 92%;
+  transition: border-color 0.2s;
+}
+.upload-card.drag-over {
+  border-color: rgba(245,158,11,0.4);
+  box-shadow: 0 32px 80px rgba(245,158,11,0.1);
+}
+
+.brand { display: inline-flex; align-items: center; gap: 11px; margin-bottom: 20px; }
+.brand-icon {
+  width: 46px; height: 46px; border-radius: 12px;
+  background: linear-gradient(135deg, #f59e0b, #d97706);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 22px;
+  box-shadow: 0 6px 20px rgba(245,158,11,0.35);
+}
+.brand-name { font-size: 28px; font-weight: 700; color: #fff; letter-spacing: -0.6px; }
+
+.upload-tagline {
+  font-size: 15px; color: rgba(255,255,255,0.38);
+  line-height: 1.65; margin-bottom: 36px;
+  max-width: 300px; margin-left: auto; margin-right: auto;
+}
+.upload-tagline em { color: rgba(255,255,255,0.6); font-style: normal; }
+
+.upload-cta {
+  display: inline-flex; align-items: center; gap: 9px;
+  padding: 13px 30px;
+  background: var(--accent); color: #1a0e00;
+  border-radius: 12px; font-size: 15px; font-weight: 600; font-family: var(--font);
+  cursor: pointer;
+  box-shadow: 0 4px 20px rgba(245,158,11,0.4);
+  transition: transform 0.12s, box-shadow 0.12s, background 0.12s;
+}
+.upload-cta:hover { background: #fbbf24; transform: translateY(-2px); box-shadow: 0 8px 28px rgba(245,158,11,0.5); }
+.upload-cta:active { transform: none; }
+.drop-hint { margin-top: 20px; font-size: 12.5px; color: rgba(255,255,255,0.2); letter-spacing: 0.2px; }
